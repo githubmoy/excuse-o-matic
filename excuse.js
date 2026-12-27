@@ -4,6 +4,7 @@ const excuses = [
   "I was debugging my coffee.",
   "My Wi-Fi was emotionally unavailable.",
   "My CI/CD pipeline ate my homework.",
+   "My CI/CD pipeline ate my homework maybe not.",
   "My deployment pipeline needed emotional support."
 ];
 
